@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.sqlite3
+*.sqlite3-*
+*.xlsx
+*.xls
+/data/
+/manual*.json
+/reports/
